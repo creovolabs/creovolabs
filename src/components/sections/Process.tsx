@@ -20,10 +20,10 @@ const steps = [
   },
   {
     num: "03",
-    label: "CAD & Surfacing",
+    label: "CAD Modeling",
     title: "Precision Geometry",
     description:
-      "Parametric modeling, NURBS surfacing, SubD organics, and Class-A finish. Every surface built with manufacturing in mind — DFM is baked in throughout, not bolted on at the end.",
+      "Parametric 3D modeling and engineering drawings. Every part built with manufacturing in mind — DFM is baked in throughout, not bolted on at the end.",
   },
   {
     num: "04",

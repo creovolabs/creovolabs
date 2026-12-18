@@ -1,7 +1,7 @@
 export const serviceTabs = [
   { id: "s01", num: "01", name: "Product Development & ID" },
   { id: "s02", num: "02", name: "Prototyping" },
-  { id: "s03", num: "03", name: "Advanced CAD & Surfacing" },
+  { id: "s03", num: "03", name: "CAD Modeling & Drawings" },
 ] as const;
 
 export const productDevCapabilities = [
@@ -134,21 +134,6 @@ export const cadCapabilities = [
     desc: "History-based, fully editable CAD models with design intent built in. Changes propagate correctly throughout the assembly.",
   },
   {
-    label: "Surfacing",
-    title: "NURBS & Mesh",
-    desc: "Non-uniform rational B-spline surfaces for smooth, mathematically precise geometry. Used for all premium exterior surfaces.",
-  },
-  {
-    label: "Organic",
-    title: "SubD Modeling",
-    desc: "Subdivision surface modeling for complex organic shapes — handles, grips, biomorphic forms — that NURBS alone can't efficiently produce.",
-  },
-  {
-    label: "Quality",
-    title: "Class-A Finish",
-    desc: "Curvature-continuous surface quality with zebra, isophote, and highlight analysis to verify optical smoothness before handoff.",
-  },
-  {
     label: "Output",
     title: "Rendering",
     desc: "Studio-quality product renders for marketing, investor decks, and pre-production approvals. Accurate material and lighting simulation.",
@@ -162,38 +147,15 @@ export const cadCapabilities = [
 
 export const cadTags = [
   "Parametric",
-  "NURBS",
-  "SubD Organic",
-  "Class-A",
   "Rendering",
   "DFM Review",
-  "Mesh Modeling",
   "Technical Drawings",
 ];
 
 export const cadBestFor = [
-  "Teams with existing CAD that needs surfacing quality",
-  "Products with organic or compound-curved surfaces",
-  "OEM or premium consumer products requiring Class-A",
+  "Ideas or sketches that need a proper 3D model",
+  "Old or hand-drawn parts that need clean CAD and drawings",
   "Pre-production DFM audit before tooling submission",
-];
-
-export const classAGrades = [
-  {
-    grade: "Class A",
-    desc: "Curvature-continuous. Required for automotive, premium consumer, and any high-gloss finish. What we deliver.",
-    variant: "a" as const,
-  },
-  {
-    grade: "Class B",
-    desc: "Tangent-continuous. Acceptable for most industrial products and textured finishes.",
-    variant: "b" as const,
-  },
-  {
-    grade: "Class C",
-    desc: "Positional only. Visible seams and reflective breaks. Not suitable for visible consumer surfaces.",
-    variant: "c" as const,
-  },
 ];
 
 export const serviceMatrix = [
@@ -212,8 +174,8 @@ export const serviceMatrix = [
     cad: "partial" as const,
   },
   {
-    client: "Team with CAD, needs surfacing",
-    sub: "Files exist, quality isn't there yet",
+    client: "Team with CAD, needs drawings",
+    sub: "Files exist, need drawings or DFM",
     productDev: "none" as const,
     prototyping: "none" as const,
     cad: "primary" as const,
@@ -267,7 +229,7 @@ export const addons = [
 export const faqs = [
   {
     q: "Can I hire you for just one service without the others?",
-    a: "Yes — all three services are available as standalone engagements. If you already have industrial design done and just need CAD and surfacing, we can scope exactly that. If you have production-ready CAD and just need prototypes built, same thing. We scope around what you actually need, not what fills a package.",
+    a: "Yes — all three services are available as standalone engagements. If you already have industrial design done and just need CAD, we can scope exactly that. If you have production-ready CAD and just need prototypes built, same thing. We scope around what you actually need, not what fills a package.",
   },
   {
     q: "What files will I get?",

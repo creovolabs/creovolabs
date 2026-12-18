@@ -37,7 +37,7 @@ function HeroContent({ animated }: { animated: boolean }) {
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">
           We own the entire development path —{" "}
           <strong className="font-semibold text-white">
-            industrial design, advanced CAD, Class-A surfacing, DFM, and
+            industrial design, advanced CAD, DFM, and
             manufacturing handoff
           </strong>{" "}
           — under one roof.
@@ -86,7 +86,7 @@ function HeroContent({ animated }: { animated: boolean }) {
       >
         We own the entire development path —{" "}
         <strong className="font-semibold text-white">
-          industrial design, advanced CAD, Class-A surfacing, DFM, and
+          industrial design, advanced CAD, DFM, and
           manufacturing handoff
         </strong>{" "}
         — under one roof.

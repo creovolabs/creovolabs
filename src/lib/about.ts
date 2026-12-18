@@ -114,7 +114,7 @@ export const differentiators = [
     num: "01",
     label: "Structure",
     title: "End-to-End Under One Roof",
-    desc: "Industrial design, advanced CAD, surfacing, prototyping, and manufacturing handoff — all in a single team that never subcontracts the hard parts.",
+    desc: "Industrial design, advanced CAD, prototyping, and manufacturing handoff — all in a single team that never subcontracts the hard parts.",
     highlight:
       "No translation loss. No fragmented vendors. No one pointing fingers. The whole development path is owned by one group that cares about the outcome.",
   },
@@ -173,10 +173,9 @@ export const serveCards = [
     icon: "user" as const,
     label: "Secondary Client",
     title: "Product Managers & R&D Teams",
-    desc: "Growing companies that need senior CAD, surfacing, or DFM support without the overhead of a full in-house engineering team. We plug in exactly where depth is needed — and step back when it isn't.",
+    desc: "Growing companies that need senior CAD or DFM support without the overhead of a full in-house engineering team. We plug in exactly where depth is needed — and step back when it isn't.",
     bullets: [
       "In-house team stretched or missing specific capability",
-      "Need Class-A surfacing on a complex organic form",
       "Pre-production DFM audit before tooling submission",
       "Senior CAD contractor without the agency overhead",
     ],

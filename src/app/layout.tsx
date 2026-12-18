@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Creovo Labs",
     description:
-      "Industrial design, advanced CAD, Class-A surfacing, DFM, and prototyping under one roof.",
+      "Industrial design, advanced CAD, DFM, and prototyping under one roof.",
     type: "website",
   },
 };

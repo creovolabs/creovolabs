@@ -31,7 +31,7 @@ const clients = [
   {
     title: "Product Managers & R&D Teams",
     description:
-      "Growing companies that need senior CAD, surfacing, or DFM support without the overhead of a full in-house team. We plug in where you need depth.",
+      "Growing companies that need senior CAD or DFM support without the overhead of a full in-house team. We plug in where you need depth.",
     icon: (
       <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
         <circle cx="11" cy="8" r="3.5" stroke="currentColor" strokeWidth="1.4" />

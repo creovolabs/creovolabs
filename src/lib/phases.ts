@@ -33,7 +33,7 @@ export const phases: Phase[] = [
     tag: "Product Design & Engineering",
     title: "From concept to production-ready geometry.",
     tagline:
-      "Industrial design, advanced CAD, surfacing, and DFM — the full design and engineering pass.",
+      "Industrial design, advanced CAD, and DFM — the full design and engineering pass.",
     description:
       "This is where the product takes shape. We develop the form language, work through ergonomics and CMF direction, translate the approved concept into precise CAD geometry, and build in manufacturing constraints from the start. The output isn't concept art — it's geometry a manufacturer can actually work from.",
     deliverables: [
@@ -41,7 +41,6 @@ export const phases: Phase[] = [
       "CMF direction (color, material, finish)",
       "Approved concept renderings",
       "Full parametric CAD model",
-      "Class-A or production surface finish",
       "Technical drawings & spec sheets",
       "DFM review report",
       "BOM (bill of materials) draft",

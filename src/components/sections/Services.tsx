@@ -34,10 +34,10 @@ const services = [
   },
   {
     num: "03",
-    title: "Advanced CAD & Surfacing",
+    title: "CAD Modeling & Drawings",
     description:
-      "Parametric design, NURBS and mesh modeling, SubD organic modeling, Class-A surfacing, rendering, and full DFM review. For teams that need production-ready geometry and premium surface quality.",
-    tags: ["Parametric", "NURBS", "SubD Organic", "Class-A", "Rendering", "DFM Review"],
+      "Parametric 3D models, engineering drawings, rendering, and DFM review. For clients who need accurate geometry a manufacturer can work from.",
+    tags: ["Parametric", "Drawings", "Rendering", "DFM Review"],
     icon: (
       <svg className="h-10 w-10 text-[#ff6600]" viewBox="0 0 44 44" fill="none">
         <path d="M7 37C7 37 14 25 22 25C30 25 37 37 37 37" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />

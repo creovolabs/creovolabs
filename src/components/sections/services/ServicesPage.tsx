@@ -11,7 +11,6 @@ import {
   cadBestFor,
   cadCapabilities,
   cadTags,
-  classAGrades,
   designFlowSteps,
   faqs,
   productDevBestFor,
@@ -441,42 +440,6 @@ export default function ServicesPage() {
             <SectionLabel>Service 03</SectionLabel>
             <div className="mt-12 grid items-start gap-16 lg:grid-cols-2 lg:gap-20">
               <div className="flex flex-col gap-6">
-                <Reveal>
-                  <div className="rounded-2xl border border-[#111111]/[0.06] bg-white p-8 md:p-10">
-                    <div className="mb-5 font-mono text-[10px] uppercase tracking-[0.12em] text-[#111111]/30">
-                      Surface Quality Reference
-                    </div>
-                    <h3 className="mb-3 text-lg font-semibold tracking-tight text-[#111111]">
-                      What does &ldquo;Class-A&rdquo; actually mean?
-                    </h3>
-                    <p className="text-sm font-light leading-relaxed text-[#111111]/60">
-                      Surface quality in CAD is graded by curvature continuity — how smoothly
-                      surfaces flow into each other. Class determines whether your product looks
-                      polished or plasticky.
-                    </p>
-                    <div className="mt-5 flex flex-col gap-2.5">
-                      {classAGrades.map((g) => (
-                        <div
-                          key={g.grade}
-                          className={`flex items-center gap-3 rounded-sm px-4 py-3 ${
-                            g.variant === "a"
-                              ? "border-l-[3px] border-l-accent bg-accent/[0.07]"
-                              : "border-l-[3px] border-l-[#111111]/15 bg-[#111111]/[0.03]"
-                          }`}
-                        >
-                          <span
-                            className={`w-14 shrink-0 font-mono text-[10px] uppercase tracking-[0.1em] ${
-                              g.variant === "a" ? "text-accent" : "text-[#111111]/50"
-                            }`}
-                          >
-                            {g.grade}
-                          </span>
-                          <span className="text-xs leading-snug text-[#111111]/60">{g.desc}</span>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </Reveal>
                 <Reveal delay={0.1}>
                   <BestForList items={cadBestFor} />
                 </Reveal>
@@ -485,17 +448,16 @@ export default function ServicesPage() {
               <div>
                 <Reveal variant="heading">
                   <h2 className="section-heading">
-                    Advanced CAD
+                    CAD Modeling
                     <br />
-                    &amp; <em>Surfacing</em>
+                    &amp; <em>Drawings</em>
                   </h2>
                 </Reveal>
                 <Reveal variant="text">
                   <p className="section-body mt-6">
-                    Parametric design, NURBS and mesh modeling, SubD organic modeling, Class-A
-                    surfacing, rendering, and full DFM review.{" "}
+                    Parametric 3D models, engineering drawings, rendering, and DFM review.{" "}
                     <strong className="font-semibold text-[#111111]">
-                      For teams that need production-ready geometry and premium surface quality.
+                      For clients who need accurate geometry a manufacturer can work from.
                     </strong>
                   </p>
                 </Reveal>
