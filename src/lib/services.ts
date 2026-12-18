@@ -270,8 +270,8 @@ export const faqs = [
     a: "Yes — all three services are available as standalone engagements. If you already have industrial design done and just need CAD and surfacing, we can scope exactly that. If you have production-ready CAD and just need prototypes built, same thing. We scope around what you actually need, not what fills a package.",
   },
   {
-    q: "What software do you work in?",
-    a: "We work across SolidWorks, Rhino 3D, KeyShot, and Fusion 360 depending on the project requirements. For organic surfacing we use Rhino + T-Splines or SubD workflows. Final deliverables can be exported in STEP, IGES, STL, or native formats depending on what your manufacturer or next vendor needs.",
+    q: "What files will I get?",
+    a: "We deliver standard CAD files, STEP and STL, that work in any major CAD program. Other formats are available on request.",
   },
   {
     q: "Do you work with products in any category?",
